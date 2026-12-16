@@ -110,7 +110,7 @@ p{margin:0 0 1em;color:var(--texto-suave);text-wrap:pretty}
 .rodape-logo img{height:56px;width:auto}
 .rodape nav{display:flex;gap:24px;flex-wrap:wrap;font-size:14.5px}
 .rodape nav a:hover{color:var(--dourado)}
-.rodape p{margin:0;color:#a9c2bf;font-size:14px;text-align:right}
+.rodape p{margin:0;color:#a9c2bf;font-size:14px;text-align:center;flex-basis:100%;order:3}
 .whats{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:60;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 12px 30px rgb(0 0 0/.30);transform:scale(1);transition:transform .45s cubic-bezier(.2,.7,.1,1)}
 .whats.visivel{transform:scale(1)}
 .whats:hover{transform:scale(1.07)}
