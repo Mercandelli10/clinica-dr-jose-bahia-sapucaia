@@ -7,7 +7,7 @@ window.SITE = {
   },
 
   contato: {
-    email: "pedro.mercan8@gmail.com", // destino atual do formulário (será trocado em breve)
+    email: "clinicajosebahiafilho@hotmail.com", // destino atual do formulário
     // Opcional: chave do Web3Forms (https://web3forms.com). Se vazio, usa FormSubmit.
     web3formsChave: "",
     assunto: "Novo contato pelo site Clínica Dr. José Bahia Sapucaia",
