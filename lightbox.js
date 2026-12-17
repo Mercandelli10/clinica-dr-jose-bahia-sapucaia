@@ -1,6 +1,6 @@
 /* Lightbox: clique numa foto para vê-la em alta */
 (() => {
-  const seletor = ".galeria img, .hero-foto img, .collage-main, .collage-small, .foto-simples img";
+  const seletor = ".galeria img, .hero-foto img, .collage-main, .collage-small, .foto-simples img, img.pro-foto, .card-curso-img img";
   const fotos = [...document.querySelectorAll(seletor)];
   if (!fotos.length) return;
 
