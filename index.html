@@ -12,14 +12,15 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:opsz,wght@36..144,300;36..144,500;36..144,600;36..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilo-novo.css?v=23">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="estilo-novo.css?v=24">
 </head>
 <body>
 
 <header class="topo">
   <a href="#inicio" class="marca" aria-label="Clínica Dr. José Bahia Sapucaia">
-    <img src="assets/logo-topo.png" alt="Clínica Dr. José Bahia Sapucaia" class="marca-logo">
+    <img src="assets/logo-topo-639.webp" srcset="assets/logo-topo-320.webp 320w, assets/logo-topo-639.webp 639w" sizes="(max-width: 1020px) 160px, 300px" alt="Clínica Dr. José Bahia Sapucaia" class="marca-logo" width="639" height="240" fetchpriority="high">
   </a>
   <nav class="menu" id="menu-principal" aria-label="Seções do site">
     <a href="#quem-sou">Quem Sou</a>
@@ -39,7 +40,7 @@
   <!-- HERO -->
   <section id="inicio" class="hero">
     <div class="wrap hero-grade">
-      <div class="hero-texto revelar">
+      <div class="hero-texto">
         <h1>Tradição, ciência e cuidado humano em cada etapa da sua saúde.</h1>
         <p class="hero-sub">Atendimento humanizado, investigação diagnóstica especializada e mais de 35 anos de experiência para crianças, adultos e idosos.</p>
         <div class="hero-botoes">
@@ -47,8 +48,8 @@
           <a class="botao botao--outline" href="#servicos">Serviços e exames</a>
         </div>
       </div>
-      <figure class="hero-foto revelar">
-        <img src="assets/img/estrutura-6.jpg" alt="Dr. José Bahia Sapucaia Filho com paciente na clínica">
+      <figure class="hero-foto">
+        <img src="assets/img/w/estrutura-6-800.webp" alt="Dr. José Bahia Sapucaia Filho com paciente na clínica" srcset="assets/img/w/estrutura-6-480.webp 480w, assets/img/w/estrutura-6-640.webp 640w, assets/img/w/estrutura-6-800.webp 800w" sizes="(max-width: 920px) 92vw, 480px" width="800" height="1067" fetchpriority="high" decoding="async">
         <figcaption class="hero-badge"><strong>+35 anos</strong><span>de experiência médica</span></figcaption>
       </figure>
     </div>
@@ -58,8 +59,8 @@
   <section id="quem-sou" class="secao">
     <div class="wrap split">
       <div class="collage revelar">
-        <img class="collage-main" src="assets/img/dr-retrato.jpg" alt="Dr. José Bahia Sapucaia Filho">
-        <img class="collage-small" src="assets/img/estrutura-2.jpg" alt="Consultório da clínica">
+        <img class="collage-main" src="assets/img/w/dr-retrato-800.webp" alt="Dr. José Bahia Sapucaia Filho" srcset="assets/img/w/dr-retrato-480.webp 480w, assets/img/w/dr-retrato-800.webp 800w" sizes="(max-width: 920px) 92vw, 520px" width="800" height="1068" loading="lazy" decoding="async">
+        <img class="collage-small" src="assets/img/w/estrutura-2-800.webp" alt="Consultório da clínica" srcset="assets/img/w/estrutura-2-480.webp 480w, assets/img/w/estrutura-2-800.webp 800w" sizes="(max-width: 920px) 45vw, 240px" width="800" height="1067" loading="lazy" decoding="async">
       </div>
       <div class="texto revelar">
         <p class="eyebrow">Confie em um especialista</p>
@@ -88,7 +89,7 @@
       </div>
       <div class="equipe-grid">
       <article class="card-pro revelar">
-        <img class="pro-foto" src="assets/img/crhistiano.jpg" alt="Fisio. Crhistiano Fraguas">
+        <img class="pro-foto" src="assets/img/w/crhistiano-800.webp" alt="Fisio. Crhistiano Fraguas" srcset="assets/img/w/crhistiano-480.webp 480w, assets/img/w/crhistiano-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="1000" loading="lazy" decoding="async">
         <div class="pro-texto">
           <p class="eyebrow">Fisioterapia Pélvica</p>
           <h3>Fisio. Crhistiano Fraguas</h3>
@@ -194,7 +195,7 @@
         <p>Tradição, ciência e cuidado humano em cada etapa da sua saúde, para crianças, adultos, idosos e suas famílias.</p>
         <a class="botao botao--verde" href="https://wa.me/5571985499432?text=Ol%C3%A1!%20Gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20atendimentos%20da%20Cl%C3%ADnica%20Dr.%20Jos%C3%A9%20Bahia%20Sapucaia%20e%20agendar%20uma%20consulta." target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
-      <figure class="foto-simples revelar"><img src="assets/img/corpo-clinico.jpg" alt="Dr. José Bahia Sapucaia Filho com paciente"></figure>
+      <figure class="foto-simples revelar"><img src="assets/img/w/corpo-clinico-1200.webp" alt="Dr. José Bahia Sapucaia Filho com paciente" srcset="assets/img/w/corpo-clinico-480.webp 480w, assets/img/w/corpo-clinico-640.webp 640w, assets/img/w/corpo-clinico-800.webp 800w, assets/img/w/corpo-clinico-1200.webp 1200w" sizes="(max-width: 920px) 92vw, 520px" width="1200" height="1600" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -243,11 +244,11 @@
           </div>
         </div>
         <div class="galeria galeria--unidade">
-          <img class="galeria-grande" src="assets/img/lp-consultorio.jpg" alt="Consultório da unidade Linus Pauling" loading="lazy">
-          <img src="assets/img/lp-recepcao.jpg" alt="Sala de espera da unidade Linus Pauling" loading="lazy">
-          <img src="assets/img/lp-entrada.jpg" alt="Entrada da clínica no Centro Médico Linus Pauling" loading="lazy">
-          <img src="assets/img/lp-exame.jpg" alt="Sala de exames da unidade Linus Pauling" loading="lazy">
-          <img src="assets/img/lp-equipamentos.jpg" alt="Equipamentos para testes diagnósticos na unidade Linus Pauling" loading="lazy">
+          <img class="galeria-grande" src="assets/img/w/lp-consultorio-1200.webp" alt="Consultório da unidade Linus Pauling" srcset="assets/img/w/lp-consultorio-480.webp 480w, assets/img/w/lp-consultorio-800.webp 800w, assets/img/w/lp-consultorio-1200.webp 1200w" sizes="(max-width: 920px) 92vw, 380px" width="1200" height="900" loading="lazy" decoding="async">
+          <img src="assets/img/w/lp-recepcao-800.webp" alt="Sala de espera da unidade Linus Pauling" srcset="assets/img/w/lp-recepcao-480.webp 480w, assets/img/w/lp-recepcao-640.webp 640w, assets/img/w/lp-recepcao-800.webp 800w" sizes="(max-width: 920px) 46vw, 190px" width="800" height="1067" loading="lazy" decoding="async">
+          <img src="assets/img/w/lp-entrada-1200.webp" alt="Entrada da clínica no Centro Médico Linus Pauling" srcset="assets/img/w/lp-entrada-480.webp 480w, assets/img/w/lp-entrada-640.webp 640w, assets/img/w/lp-entrada-800.webp 800w, assets/img/w/lp-entrada-1200.webp 1200w" sizes="(max-width: 920px) 46vw, 190px" width="1200" height="900" loading="lazy" decoding="async">
+          <img src="assets/img/w/lp-exame-1200.webp" alt="Sala de exames da unidade Linus Pauling" srcset="assets/img/w/lp-exame-480.webp 480w, assets/img/w/lp-exame-640.webp 640w, assets/img/w/lp-exame-800.webp 800w, assets/img/w/lp-exame-1200.webp 1200w" sizes="(max-width: 920px) 46vw, 190px" width="1200" height="900" loading="lazy" decoding="async">
+          <img src="assets/img/w/lp-equipamentos-1200.webp" alt="Equipamentos para testes diagnósticos na unidade Linus Pauling" srcset="assets/img/w/lp-equipamentos-480.webp 480w, assets/img/w/lp-equipamentos-640.webp 640w, assets/img/w/lp-equipamentos-800.webp 800w, assets/img/w/lp-equipamentos-1200.webp 1200w" sizes="(max-width: 920px) 46vw, 190px" width="1200" height="675" loading="lazy" decoding="async">
         </div>
       </article>
 
@@ -267,10 +268,10 @@
           </div>
         </div>
         <div class="galeria galeria--unidade">
-          <img class="galeria-grande" src="assets/img/hb-consultorio.jpg" alt="Consultório da unidade Hospital da Bahia" loading="lazy">
-          <img src="assets/img/hb-mesa.jpg" alt="Mesa de atendimento da unidade Hospital da Bahia" loading="lazy">
-          <img src="assets/img/hb-exame.jpg" alt="Sala de exame da unidade Hospital da Bahia" loading="lazy">
-          <img class="galeria-larga" src="assets/img/hb-espera.jpg" alt="Área de atendimento da unidade Hospital da Bahia" loading="lazy">
+          <img class="galeria-grande" src="assets/img/w/hb-consultorio-1200.webp" alt="Consultório da unidade Hospital da Bahia" srcset="assets/img/w/hb-consultorio-480.webp 480w, assets/img/w/hb-consultorio-800.webp 800w, assets/img/w/hb-consultorio-1200.webp 1200w" sizes="(max-width: 920px) 92vw, 380px" width="1200" height="1600" loading="lazy" decoding="async">
+          <img src="assets/img/w/hb-mesa-800.webp" alt="Mesa de atendimento da unidade Hospital da Bahia" srcset="assets/img/w/hb-mesa-480.webp 480w, assets/img/w/hb-mesa-640.webp 640w, assets/img/w/hb-mesa-800.webp 800w" sizes="(max-width: 920px) 46vw, 190px" width="800" height="1067" loading="lazy" decoding="async">
+          <img src="assets/img/w/hb-exame-1200.webp" alt="Sala de exame da unidade Hospital da Bahia" srcset="assets/img/w/hb-exame-480.webp 480w, assets/img/w/hb-exame-640.webp 640w, assets/img/w/hb-exame-800.webp 800w, assets/img/w/hb-exame-1200.webp 1200w" sizes="(max-width: 920px) 46vw, 190px" width="1200" height="1600" loading="lazy" decoding="async">
+          <img class="galeria-larga" src="assets/img/w/hb-espera-800.webp" alt="Área de atendimento da unidade Hospital da Bahia" srcset="assets/img/w/hb-espera-480.webp 480w, assets/img/w/hb-espera-800.webp 800w" sizes="(max-width: 920px) 92vw, 380px" width="800" height="1067" loading="lazy" decoding="async">
         </div>
       </article>
     </div>
@@ -296,37 +297,37 @@
         <div class="blog-grid">
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=pLmae0NzGpw" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Incontinência Urinária: dúvidas, exames e tratamentos">
-              <img src="assets/img/pod-pLmae0NzGpw.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-pLmae0NzGpw-800.webp" alt="" srcset="assets/img/w/pod-pLmae0NzGpw-480.webp 480w, assets/img/w/pod-pLmae0NzGpw-640.webp 640w, assets/img/w/pod-pLmae0NzGpw-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 10/12/2026</p><h3>Incontinência Urinária: dúvidas, exames e tratamentos</h3><p>Com Dr. José Bahia Sapucaia Filho e Fisio. Crhistiano Fraguas</p><a class="blog-link" href="https://www.youtube.com/watch?v=pLmae0NzGpw" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=JIFhs2ZxvlY" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Saúde Pélvica: prevenção, exames e tratamentos">
-              <img src="assets/img/pod-JIFhs2ZxvlY.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-JIFhs2ZxvlY-800.webp" alt="" srcset="assets/img/w/pod-JIFhs2ZxvlY-480.webp 480w, assets/img/w/pod-JIFhs2ZxvlY-640.webp 640w, assets/img/w/pod-JIFhs2ZxvlY-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 29/10/2026</p><h3>Saúde Pélvica: prevenção, exames e tratamentos</h3><p>Com Dra. Joana Pessoa</p><a class="blog-link" href="https://www.youtube.com/watch?v=JIFhs2ZxvlY" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=rmU4nEoYwig" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Você está sendo bombardeado por notícias? Seu corpo paga o preço">
-              <img src="assets/img/pod-rmU4nEoYwig.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-rmU4nEoYwig-800.webp" alt="" srcset="assets/img/w/pod-rmU4nEoYwig-480.webp 480w, assets/img/w/pod-rmU4nEoYwig-640.webp 640w, assets/img/w/pod-rmU4nEoYwig-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 04/09/2026</p><h3>Você está sendo bombardeado por notícias? Seu corpo paga o preço</h3><p>Estresse, informação em excesso e saúde</p><a class="blog-link" href="https://www.youtube.com/watch?v=rmU4nEoYwig" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=IvzghlLd_jY" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Eixo Intestino-Cérebro: entenda essa conexão">
-              <img src="assets/img/pod-IvzghlLd_jY.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-IvzghlLd_jY-800.webp" alt="" srcset="assets/img/w/pod-IvzghlLd_jY-480.webp 480w, assets/img/w/pod-IvzghlLd_jY-640.webp 640w, assets/img/w/pod-IvzghlLd_jY-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 06/08/2026</p><h3>Eixo Intestino-Cérebro: entenda essa conexão</h3><p>PodSaúde Pélvica Ep. 05 · Fisio. Vinícius Pugliese</p><a class="blog-link" href="https://www.youtube.com/watch?v=IvzghlLd_jY" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=mKjhgOWjn1Y" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Incontinência Fecal: diagnóstico e tratamento">
-              <img src="assets/img/pod-mKjhgOWjn1Y.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-mKjhgOWjn1Y-800.webp" alt="" srcset="assets/img/w/pod-mKjhgOWjn1Y-480.webp 480w, assets/img/w/pod-mKjhgOWjn1Y-640.webp 640w, assets/img/w/pod-mKjhgOWjn1Y-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 05/05/2026</p><h3>Incontinência Fecal: diagnóstico e tratamento</h3><p>PodSaúde Pélvica Ep. 04 · Fisio. Vinícius Pugliese</p><a class="blog-link" href="https://www.youtube.com/watch?v=mKjhgOWjn1Y" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
           <article class="card-blog card-pod">
             <a class="pod-capa" href="https://www.youtube.com/watch?v=BttPj5a0JTA" target="_blank" rel="noopener" aria-label="Assistir no YouTube: Constipação Intestinal: soluções reais">
-              <img src="assets/img/pod-BttPj5a0JTA.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span>
+              <img src="assets/img/w/pod-BttPj5a0JTA-800.webp" alt="" srcset="assets/img/w/pod-BttPj5a0JTA-480.webp 480w, assets/img/w/pod-BttPj5a0JTA-640.webp 640w, assets/img/w/pod-BttPj5a0JTA-800.webp 800w" sizes="(max-width: 920px) 92vw, 340px" width="800" height="450" loading="lazy" decoding="async"><span class="video-play" aria-hidden="true"></span>
             </a>
             <div class="card-blog-texto"><p class="blog-tipo">Podcast · 12/03/2026</p><h3>Constipação Intestinal: soluções reais</h3><p>Com Fisio. Vinícius Pugliese</p><a class="blog-link" href="https://www.youtube.com/watch?v=BttPj5a0JTA" target="_blank" rel="noopener">Assistir no YouTube</a></div>
           </article>
@@ -337,7 +338,7 @@
       <!-- CURSOS: dados de manometriaebiofeedback.com.br e do Linktree da clínica (dez/2026) -->
       <div class="painel" role="tabpanel" id="painel-cursos" aria-labelledby="aba-cursos">
         <article class="card-curso">
-          <figure class="card-curso-img"><img src="assets/img/curso-manometria.jpg" alt="Card do Curso Teórico-Prático de Manometria de Alta Resolução e Biofeedback Anorretal, 02 e 03 de abril de 2027, com Dr. José Bahia Sapucaia Filho e Fisio. Crhistiano Fraguas" loading="lazy"></figure>
+          <figure class="card-curso-img"><img src="assets/img/w/curso-manometria-800.webp" alt="Card do Curso Teórico-Prático de Manometria de Alta Resolução e Biofeedback Anorretal, 02 e 03 de abril de 2027, com Dr. José Bahia Sapucaia Filho e Fisio. Crhistiano Fraguas" srcset="assets/img/w/curso-manometria-480.webp 480w, assets/img/w/curso-manometria-640.webp 640w, assets/img/w/curso-manometria-800.webp 800w" sizes="(max-width: 920px) 460px, 320px" width="800" height="1000" loading="lazy" decoding="async"></figure>
           <div class="card-curso-corpo">
           <div class="card-curso-texto">
             <p class="blog-tipo">Curso teórico-prático · Vagas limitadas</p>
@@ -519,7 +520,7 @@
 <footer class="rodape-v2">
   <div class="wrap rod-grade">
     <div class="rod-marca">
-      <img src="assets/logo-topo.png" alt="Clínica Dr. José Bahia Sapucaia" class="rod-logo">
+      <img src="assets/logo-topo-320.webp" srcset="assets/logo-topo-320.webp 320w, assets/logo-topo-639.webp 639w" sizes="230px" alt="Clínica Dr. José Bahia Sapucaia" class="rod-logo" width="639" height="240" loading="lazy" decoding="async">
       <p>Tradição, ciência e cuidado humano em Cirurgia Pediátrica, Coloproctologia e Fisiologia Anorretal.</p>
       <div class="rod-redes">
         <a href="https://instagram.com/clinicadrjosebahiasapucaia" target="_blank" rel="noopener" aria-label="Instagram da clínica"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg></a>
@@ -528,7 +529,7 @@
       </div>
     </div>
     <nav class="rod-col" aria-label="Links do rodapé">
-      <h4>Navegação</h4>
+      <h2 class="rod-titulo">Navegação</h2>
       <a href="#quem-sou">Quem Sou</a>
       <a href="#servicos">Serviços e Exames</a>
       <a href="#especialidades">Especialidades</a>
@@ -537,7 +538,7 @@
       <a href="#blog">Blog</a>
     </nav>
     <div class="rod-col">
-      <h4>Unidades</h4>
+      <h2 class="rod-titulo">Unidades</h2>
       <div class="rod-unidade">
         <strong>Centro Médico Linus Pauling</strong>
         <span>Rua Altino Serbeto de Barros, Sala 1701 · Itaigara</span>
@@ -550,7 +551,7 @@
       </div>
     </div>
     <div class="rod-col">
-      <h4>Contato</h4>
+      <h2 class="rod-titulo">Contato</h2>
       <a href="https://wa.me/5571985499432" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>(71) 98549-9432</a>
       <a href="https://wa.me/5571985499433" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>(71) 98549-9433</a>
       <a href="mailto:clinicajosebahiafilho@hotmail.com" class="rod-email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>clinicajosebahiafilho@hotmail.com</a>
@@ -571,7 +572,7 @@
 
 <script src="config.js"></script>
 <script src="app.js?v=3"></script>
-<script src="lightbox.js"></script>
+<script src="lightbox.js?v=2"></script>
 <script src="menu.js"></script>
 <script src="blog.js?v=2"></script>
 </body>

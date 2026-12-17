@@ -22,7 +22,7 @@
 
   fotos.forEach((img) => {
     img.addEventListener("click", () => {
-      ampliada.src = img.currentSrc || img.src;
+      ampliada.src = img.srcset ? img.srcset.split(",").pop().trim().split(" ")[0] : (img.currentSrc || img.src);
       ampliada.alt = img.alt || "";
       caixa.classList.add("aberta");
       document.body.style.overflow = "hidden";

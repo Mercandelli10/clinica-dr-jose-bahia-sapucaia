@@ -431,3 +431,10 @@ section[id] .ancora{position:absolute;margin-top:-175px}
 @media(max-width:560px){.rod-sep{display:none}.rod-cidade{display:block}}
 @media(max-width:560px){.rod-col>a.rod-cta{width:100%;justify-content:center}}
 @media(max-width:1020px) and (min-width:561px){.rod-base-grade{padding-right:84px}}
+/* PageSpeed: contraste AA e títulos do rodapé */
+:root{--dourado-escuro:#806640}
+.botao--dourado,.topo .menu-cta,.rod-cta{color:#173232!important}
+.botao--dourado:hover{background:#c9ab7a}
+.rod-col .rod-titulo{font:600 12px var(--texto-fonte);letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);margin:6px 0 8px;line-height:1.4}
+@media(max-width:560px){.rod-col .rod-titulo{margin:0 0 6px}nav.rod-col .rod-titulo{grid-column:1/-1}}
+.unidade-tag{color:#173232}
