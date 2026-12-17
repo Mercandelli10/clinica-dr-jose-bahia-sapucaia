@@ -438,3 +438,5 @@ section[id] .ancora{position:absolute;margin-top:-175px}
 .rod-col .rod-titulo{font:600 12px var(--texto-fonte);letter-spacing:.24em;text-transform:uppercase;color:var(--dourado);margin:6px 0 8px;line-height:1.4}
 @media(max-width:560px){.rod-col .rod-titulo{margin:0 0 6px}nav.rod-col .rod-titulo{grid-column:1/-1}}
 .unidade-tag{color:#173232}
+/* Títulos na Georgia (visual aprovado) */
+:root{--titulo:Georgia,"Times New Roman",serif}
