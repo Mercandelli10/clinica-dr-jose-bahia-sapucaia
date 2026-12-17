@@ -440,3 +440,11 @@ section[id] .ancora{position:absolute;margin-top:-175px}
 .unidade-tag{color:#173232}
 /* Títulos na Georgia (visual aprovado) */
 :root{--titulo:Georgia,"Times New Roman",serif}
+/* Serviços e Exames: título visível nas caixas brancas e sem sobras */
+.secao--escura .card-lista h3{color:var(--verde);font-size:26px;margin:0 0 4px;padding-bottom:14px;border-bottom:1px solid var(--linha)}
+.card-lista{padding:30px 32px 26px}
+.card-lista .lista{margin:14px 0 0;gap:2px}
+.card-lista .grupo{margin:20px 0 0}
+.card-lista h3 + .grupo{margin-top:16px}
+#servicos .duas-colunas{align-items:start}
+@media(max-width:520px){.card-lista{padding:24px 20px 20px}.secao--escura .card-lista h3{font-size:23px}}
